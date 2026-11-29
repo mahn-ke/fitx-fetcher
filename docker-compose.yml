@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/fitx-fetcher:latest@sha256:5562de7961cfdec0c8303aaedec0899f90214df6ca4540d2f9bf5b412318d99e
+    image: ghcr.io/mahn-ke/fitx-fetcher:latest@sha256:d8f07e7204e662cf71f0a604e8cf38e59c2ac2b7d5c5e57381cae20acc599da2
     restart: unless-stopped
     environment:
       - RUN_AT_STARTUP=true
